@@ -1,6 +1,6 @@
 # desaparecidos.uy Project Status
 
-Last updated: 2026-11-28
+Last updated: 2026-11-28 17:12 GMT-3
 
 ## Project purpose
 
@@ -580,3 +580,11 @@ Tomas authorised all available catalogue portraits for private rendering of the 
 Compose one self-contained segment per person, with the final portrait and legible name held together. Compare an authored application sequence with a single-display installation playlist that visits each eligible segment once per cycle before reshuffling. Neither public release nor completion is implied by queue admission.
 
 The first eight-target proof used one bounded render per person and a fixed concatenation with named holds. All eight search histories were independently verified; no temporal-causality violations occurred. The larger 246-input fine-structure Elena test resolved some profile detail more clearly but dropped geometric coverage to 86.2% and exposed large black gaps; do not promote that preset. Retain the coarse assembly and use finer regions for local refinement rather than lowering the maximum region size globally. The exact private preview and crawl evidence are recorded in the [BIENALSUR application status](https://github.com/krahd/professional-opportunities/blob/main/artwork-proposals/2026-11-30_bienalsur-2027-28_estan-en-todas-partes/STATUS.md#eight-portrait-sequence-test--28-november-2026). Full-catalogue rendering and release are not completed.
+
+### Offline Composer
+
+The optional [local Composer](scripts/estan-composer/README.md) lets the artist direct an existing *Están en todas partes* crop plan without changing the matcher. Comparing a stream of distinct, legible photographs with a longer hold on an actual match is the default timing approach. Independent passing-photo, match-pause and travel controls; draggable search/closing layout; numeric positioning; typography and closing text; independently controlled closing movement, image fade, text fade and final fade; and portrait inclusion/order are implemented. Settings can be saved and opened locally. The renderer uses the same canvas as preview and excludes editor guides.
+
+Only source and instructions are tracked. The two-portrait trial requires the private media pack delivered separately and has no release status change. Other catalogue portraits, crawling, matching and the maintained GUI are unaffected. The build from the private ZIP reproduces the delivered HTML byte-for-byte. Chromium tests covered offline opening, no network requests, layout dragging, timing, typography, sequence, settings round-trip and a decoded 960 × 540 VP8 export at 24 fps; Safari and the full catalogue were not tested.
+
+Last updated: 2026-11-28 17:12 GMT-3

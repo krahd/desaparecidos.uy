@@ -39,6 +39,10 @@ The prototype provides:
 
 Generated outputs, raw downloads, crawl caches, crawl trails, rejected candidates, temporary processed copies, and review manifests are intentionally ignored by git. The curated portrait collection in `doc/fotos-desaparecidos/`, the canonical target store at `data/persons/disappeared.json`, and reviewed selected portrait derivatives under `assets/targets/disappeared/selected/` are trackable project corpus files.
 
+## Local Composer
+
+The [offline Composer](scripts/estan-composer/README.md) edits an existing *Están en todas partes* crop plan. Set search and match timing, layout, text and typography, closing fades, and portrait order. Preview and export a local WebM. Private review media is supplied separately and never committed.
+
 ## Local GUI
 
 The normal workflow is the local web GUI.

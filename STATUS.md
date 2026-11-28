@@ -572,3 +572,9 @@ For the ZKM / Arte Útil submission, the remaining project-level evidence improv
 - The required local `krahd/tom-work-admin/projects/desaparecidos-uy.md` summary now records the complete 5:24 edition, completion-first workflow and 224-test verification, preserving the earlier calibration record. The separate-repository update follows the user's existing approval. Existing changes were preserved; registry lifecycle state and deadline did not change.
 
 Last updated: 2026-09-09 02:28 GMT-6
+
+### 28 November 2026 — BIENALSUR private rendering queue
+
+Tomas authorised all available catalogue portraits for private rendering of the single-channel, multi-person *Están en todas partes* study (message `Sentinel_2a28a46d43108191bbbfc09299270cbd`). The private queue covers all 202 existing target-manifest rows: 2 previously eligible and 200 newly eligible for this batch only. Two additional person records do not have a selected portrait and cannot be rendered yet. This applies to the BIENALSUR study and does not change the canonical person record, historical-identification review, portrait-rights review, source-photo reuse or output release. Never synthesize an absent or uncertain likeness. Save rendered bytes, candidate data and acquisition logs outside Git.
+
+Compose one self-contained segment per person, with the final portrait and legible name held together. Compare an authored application sequence with a single-display installation playlist that visits each eligible segment once per cycle before reshuffling. Neither public release nor completion is implied by queue admission.

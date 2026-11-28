@@ -1,6 +1,6 @@
 # desaparecidos.uy Project Status
 
-Last updated: 2026-09-09 02:28 GMT-6
+Last updated: 2026-11-28
 
 ## Project purpose
 
@@ -578,3 +578,5 @@ Last updated: 2026-09-09 02:28 GMT-6
 Tomas authorised all available catalogue portraits for private rendering of the single-channel, multi-person *Están en todas partes* study (message `Sentinel_2a28a46d43108191bbbfc09299270cbd`). The private queue covers all 202 existing target-manifest rows: 2 previously eligible and 200 newly eligible for this batch only. Two additional person records do not have a selected portrait and cannot be rendered yet. This applies to the BIENALSUR study and does not change the canonical person record, historical-identification review, portrait-rights review, source-photo reuse or output release. Never synthesize an absent or uncertain likeness. Save rendered bytes, candidate data and acquisition logs outside Git.
 
 Compose one self-contained segment per person, with the final portrait and legible name held together. Compare an authored application sequence with a single-display installation playlist that visits each eligible segment once per cycle before reshuffling. Neither public release nor completion is implied by queue admission.
+
+The first eight-target proof used one bounded render per person and a fixed concatenation with named holds. All eight search histories were independently verified; no temporal-causality violations occurred. The larger 246-input fine-structure Elena test resolved some profile detail more clearly but dropped geometric coverage to 86.2% and exposed large black gaps; do not promote that preset. Retain the coarse assembly and use finer regions for local refinement rather than lowering the maximum region size globally. The exact private preview and crawl evidence are recorded in the [BIENALSUR application status](https://github.com/krahd/professional-opportunities/blob/main/artwork-proposals/2026-11-30_bienalsur-2027-28_estan-en-todas-partes/STATUS.md#eight-portrait-sequence-test--28-november-2026). Full-catalogue rendering and release are not completed.
